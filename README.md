@@ -2,7 +2,7 @@
 
 ## 📌 About Me
 
-Hi, I’m **Moncef Souilah** — a Full-Stack Developer passionate about turning ideas into polished, production-ready software.
+Hi, I’m **Moncef Souilah**, a Full-Stack Developer passionate about turning ideas into polished, production-ready software.
 
 I specialize in building complete web platforms from database schema design to responsive user interfaces. I believe great software is defined by three things: simplicity in design, clarity in code, and reliability in performance. Always learning, always building.
 
