@@ -1,4 +1,4 @@
-<img src="https://capsule-render.vercel.app/api?type=venom&height=200&color=0:0d1117,100:f59e0b&text=Moncef%20Souilah&fontSize=50&fontColor=FFFFFF&animation=fadeIn&fontAlignY=40&desc=Full%20Stack%20Software%20Developer&descSize=19&descColor=94a3b8&descAlignY=64" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=venom&height=200&color=0:000000,100:161b22&text=Moncef%20Souilah&fontSize=50&fontColor=FFFFFF&animation=fadeIn&fontAlignY=40&desc=Full%20Stack%20Software%20Developer&descSize=19&descColor=8b949e&descAlignY=64" width="100%"/>
 
 ## 📌 About Me
 
@@ -30,7 +30,7 @@ I specialize in building complete software solutions, from database schema archi
 <br>
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=js,ts,react,tailwind,vite,html,css,php,nodejs,mysql,git,github,vscode,postman,vercel,figma&perline=8" alt="Tech Stack Icons" />
+  <img src="https://skillicons.dev/icons?i=js,ts,react,tailwind,vite,html,css,php,nodejs,mysql,git,github,vscode,postman,vercel,figma&perline=8&theme=dark" alt="Tech Stack Icons" />
 </p>
 
 ---
@@ -38,12 +38,12 @@ I specialize in building complete software solutions, from database schema archi
 ## 📊 GitHub Overview
 
 <p align="center">
-  <img height="175em" src="https://github-readme-stats.vercel.app/api?username=Moncef37i&show_icons=true&theme=tokyonight&border_radius=8&count_private=true" alt="Moncef37i's GitHub Stats" />
-  <img height="175em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Moncef37i&layout=compact&theme=tokyonight&border_radius=8&langs_count=6" alt="Top Languages" />
+  <img height="175em" src="https://github-readme-stats.vercel.app/api?username=Moncef37i&show_icons=true&theme=dark&border_radius=8&count_private=true" alt="Moncef37i's GitHub Stats" />
+  <img height="175em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Moncef37i&layout=compact&theme=dark&border_radius=8&langs_count=6" alt="Top Languages" />
 </p>
 
 <p align="center">
-  <img src="https://streak-stats.demolab.com/?user=Moncef37i&theme=tokyonight&hide_border=true&cache_seconds=86400" alt="Moncef37i's GitHub Streak" width="95%" />
+  <img src="https://streak-stats.demolab.com/?user=Moncef37i&theme=dark&hide_border=true&cache_seconds=86400" alt="Moncef37i's GitHub Streak" width="95%" />
 </p>
 
 ---
