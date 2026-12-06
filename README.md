@@ -35,16 +35,83 @@ I specialize in building complete software solutions, from database schema archi
 
 ---
 
-## 📊 GitHub Overview
+## 💼 Experience
 
-<p align="center">
-  <img height="175" src="https://github-stats-extended.vercel.app/api?username=Moncef37i&show_icons=true&theme=dark&hide_border=true&border_radius=8&count_private=true" alt="Moncef37i's GitHub Stats" />
-  <img height="175" src="https://github-stats-extended.vercel.app/api/top-langs/?username=Moncef37i&layout=compact&theme=dark&hide_border=true&border_radius=8&langs_count=6" alt="Top Languages" />
-</p>
+| When | Role | What I did |
+| :--- | :--- | :--- |
+| **2025 – Present** | **Full-Stack Developer** · Freelance & Client Projects | Delivered **20+ completed & sold web applications** with full database architecture (MySQL / SQL), PHP & Node.js backends, REST APIs, React, TypeScript, Tailwind CSS, and Vite. |
+| **2024** | **Front-End Developer** · Personal Projects | Crafted responsive websites with HTML, CSS, and JavaScript focused on clean UI and smooth interactions. |
+| **2022** | **Computer Science Studies** · Institut | Formal education in computer science, algorithms, data structures, and programming fundamentals. |
+| **2021** | **Discovered Web Dev** · Self-Development | Started learning HTML and CSS, built first web pages, and never looked back. |
 
-<p align="center">
-  <img src="https://streak-stats.demolab.com/?user=Moncef37i&theme=dark&hide_border=true&border_radius=8&cache_seconds=86400" alt="Moncef37i's GitHub Streak" />
-</p>
+---
+
+## 🚀 Highlights
+
+> **20+ full-stack projects completed and sold to clients** — complete end-to-end systems with relational databases (MySQL / SQL), secure backends, and production-ready UIs.
+
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>🧭 <a href="https://github.com/Moncef37i/pathweaver">PathWeaver</a></h3>
+      <p>Developer career &amp; learning platform featuring skill tracking, project management, interactive career roadmaps, analytics charts, and interview prep.</p>
+      <code>React</code> <code>JavaScript</code> <code>CSS</code>
+    </td>
+    <td width="50%" valign="top">
+      <h3>🏫 <a href="https://github.com/Moncef37i/smartschool-dz">SmartSchool DZ</a></h3>
+      <p>Modern School Management System (SaaS Dashboard) for centralized management of students, faculty, academics, and school operations.</p>
+      <code>React</code> <code>Tailwind CSS</code> <code>Framer Motion</code>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>🏨 <a href="https://github.com/Moncef37i/The-Golden-Atrium">The Golden Atrium</a></h3>
+      <p>Premium luxury hotel website featuring cinematic hero animations, room showcase, and an elegant booking UI crafted for five-star hospitality.</p>
+      <code>HTML</code> <code>CSS</code> <code>JavaScript</code>
+    </td>
+    <td width="50%" valign="top">
+      <h3>🌌 <a href="https://github.com/Moncef37i/portfolio">3D Galaxy Portfolio</a></h3>
+      <p>Cinematic developer portfolio with animated starfield, interactive 3D Tech Stack globe, custom cursor, and full-screen project showcase.</p>
+      <code>HTML</code> <code>CSS</code> <code>JavaScript</code>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>☕ <a href="https://github.com/Moncef37i/Coffee-shop">Coffee Shop</a></h3>
+      <p>Responsive coffee shop website with animated menu, parallax hero section, smooth scroll interactions, and a functional cart.</p>
+      <code>HTML</code> <code>CSS</code>
+    </td>
+    <td width="50%" valign="top">
+      <h3>🚗 <a href="https://github.com/Moncef37i/Location-de-voiture">Location Voiture</a></h3>
+      <p>Complete car rental platform with vehicle catalogue, daily pricing in DA, reservation system, and responsive card interactions.</p>
+      <code>HTML</code> <code>CSS</code> <code>JavaScript</code>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>✈️ <a href="https://moncef37i.github.io/algeria-travel-agency/">Travel Agency</a></h3>
+      <p>Luxury travel agency website for Algeria featuring destination showcases, premium tour packages, and multilingual support.</p>
+      <code>HTML</code> <code>CSS</code> <code>JavaScript</code>
+    </td>
+    <td width="50%" valign="top">
+      <h3>🦷 <a href="https://moncef37i.github.io/dental-clinic/">PureSmile Dentistry</a></h3>
+      <p>Modern dental clinic website crafted with React featuring smooth appointment booking, service showcases, and clean UI.</p>
+      <code>React</code>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>🍽️ <a href="https://moncef37i.github.io/Tavola-Restaurant/">Tavola Restaurant</a></h3>
+      <p>Vibrant restaurant website built with React featuring an elegant menu showcase, smooth scroll animations, and reservation flow.</p>
+      <code>React</code>
+    </td>
+    <td width="50%" valign="top">
+      <h3>🎨 <a href="https://github.com/Moncef37i/portfolio-template">Portfolio Template</a></h3>
+      <p>Clean, customizable open-source portfolio template for developers and creatives with smooth animations and responsive design.</p>
+      <code>HTML</code> <code>CSS</code> <code>JavaScript</code>
+    </td>
+  </tr>
+</table>
 
 ---
 
