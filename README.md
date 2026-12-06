@@ -2,13 +2,13 @@
 
 ## 📌 About Me
 
-Hi, I'm **Moncef Souilah**, an Independent **Full-Stack Software Developer** from **Algeria** focused on building fast, scalable, and user-centric web applications.
+Hi, I'm **Moncef Souilah**, an Independent **Full-Stack Software Developer** from **Algeria 🇩🇿** focused on building fast, scalable, and user-centric web applications.
 
 I've designed, built, and delivered **50+ complete full-stack & client projects** (including **10+ enterprise web apps**, built both solo and in team collaborations), handling everything from **relational database architecture (MySQL / SQL)** and **secure backend APIs (PHP / Node.js)** to **modern, responsive front-end interfaces (React / TypeScript / Tailwind CSS)**.
 
 With a **competitive programming mindset**, I enjoy turning complex problems into clean, high-performance solutions. Whether it's a SaaS dashboard, an e-commerce platform, or a custom business system, I care deeply about **clean architecture, speed, and pixel-perfect UX**. Always learning, always shipping.
 
-Outside of coding, I enjoy competitive FPS games like **Counter-Strike**. Back in **2013**, I contributed to developing Algerian CS community servers (**Zombie Mode**, **Base Builder**, and **FFA**), won a **LAN tournament** with my team in **2014**, and ranked among the **top 1% players in Algeria** in **2014**.
+Outside of coding, I enjoy **football**, **swimming**, **calisthenics**, and competitive FPS games like **Counter-Strike**. Back in **2013**, I contributed to developing Algerian CS community servers (**Zombie Mode**, **Base Builder**, and **FFA**), won a **LAN tournament** with my team in **2015**, and ranked among the **top 1% players in Algeria** in **2016**.
 
 ### ⚡ Core Focus Areas
 - 🌐 **End-to-End Full-Stack Engineering:** Building complete web apps with React, TypeScript, PHP, Node.js, and REST APIs.
@@ -44,6 +44,7 @@ Outside of coding, I enjoy competitive FPS games like **Counter-Strike**. Back i
 | **2024** | **Front-End Developer** · Personal & Open-Source Projects | Built responsive, animation-rich websites and reusable templates using **HTML5**, **CSS3**, **Bootstrap**, and **JavaScript (ES6+)**, implementing interactive menus, parallax heroes, multilingual support, and smooth scroll experiences. |
 | **2022** | **Computer Science Studies** · Institut | Formal education in computer science: algorithms, data structures, relational database modeling (SQL), and software engineering fundamentals. |
 | **2021** | **Discovered Web Development** · Self-Development | Started with HTML & CSS, built first interactive web pages, and transitioned into full-stack problem solving. |
+| **2013** | **Community Server Developer** · Counter-Strike | Contributed to developing and configuring Algerian CS community servers (**Zombie Mode**, **Base Builder**, and **FFA**), which sparked my passion for coding and software engineering. |
 
 ## 🚀 Featured Projects
 
