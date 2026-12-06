@@ -1,4 +1,4 @@
-<img src="https://capsule-render.vercel.app/api?type=waving&height=260&color=0e0d0d&text=Moncef%20Souilah&fontSize=58&fontColor=FFFFFF&animation=fadeIn&fontAlignY=38&desc=Full%20Stack%20Software%20Developer%20%7C%20Algeria&descSize=22&descColor=5bc8f5&descAlignY=60" width="100%" alt="Moncef Souilah - Full Stack Software Developer | Algeria" />
+<img src="https://capsule-render.vercel.app/api?type=venom&height=200&color=0e0d0d&text=Moncef%20Souilah&fontSize=50&fontColor=FFFFFF&animation=fadeIn&fontAlignY=40&desc=Full%20Stack%20Software%20Developer%20%7C%20Algeria&descSize=19&descColor=8b949e&descAlignY=64" width="100%" alt="Moncef Souilah - Full Stack Software Developer | Algeria" />
 
 <p align="center">
   <a href="https://moncef37i.github.io/portfolio/">
@@ -20,7 +20,7 @@
 
 ## 📌 About Me
 
-Hi, I'm **Moncef Souilah**, an Independent **Full-Stack Software Developer** from **Algeria** focused on building fast, scalable, and user-centric web applications.
+Hi, I'm **Moncef Souilah**, an Independent **Full-Stack Software Developer** from **Algeria 🇩🇿** focused on building fast, scalable, and user-centric web applications.
 
 I've designed, built, and delivered **50+ complete full-stack & client projects** (including **10+ enterprise web apps**, built both solo and in team collaborations), handling everything from **relational database architecture (MySQL / SQL)** and **secure backend APIs (PHP / Node.js)** to **modern, responsive front-end interfaces (React / TypeScript / Tailwind CSS)**.
 
@@ -130,3 +130,19 @@ Outside of coding, I enjoy **football**, **swimming**, **calisthenics**, and com
     </td>
   </tr>
 </table>
+
+## 🗣️ Languages
+
+<div align="center">
+
+| Language | Proficiency |
+| :--- | :--- |
+| 🇩🇿 **Arabic** | `Native` |
+| 🇫🇷 **French** | `Fluent` |
+| 🇬🇧 **English** | `Professional` |
+
+</div>
+
+## 💬 Let's Work Together
+
+Open to **full-time roles**, **freelance projects**, and **collaborations**. Reach out via [Email](mailto:souilahmoncef99@gmail.com), [WhatsApp](https://wa.me/213673940984), or explore more on my [Portfolio](https://moncef37i.github.io/portfolio/).
