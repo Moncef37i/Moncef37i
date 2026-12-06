@@ -1,5 +1,4 @@
 <img src="https://capsule-render.vercel.app/api?type=venom&height=200&color=0e0d0d&text=Moncef%20Souilah&fontSize=50&fontColor=FFFFFF&animation=fadeIn&fontAlignY=40&desc=Full%20Stack%20Software%20Developer%20%7C%20Algeria&descSize=19&descColor=8b949e&descAlignY=64" width="100%" alt="Moncef Souilah - Full Stack Software Developer | Algeria" />
-
 <p align="center">
   <a href="https://moncef37i.github.io/portfolio/">
     <img src="https://img.shields.io/badge/Portfolio-2563EB?style=for-the-badge&logo=google-chrome&logoColor=white" alt="Portfolio" />
