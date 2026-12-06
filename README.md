@@ -2,9 +2,9 @@
 
 ## 📌 About Me
 
-Hi, I'm **Moncef Souilah**, an Independent **Full-Stack Software Developer** from **Algeria** focused on building fast, scalable, and user-centric web applications.
+Hi, I'm **Moncef Souilah**, an Independent **Full-Stack Software Developer** from **Algeria 🇩🇿** focused on building fast, scalable, and user-centric web applications.
 
-I've designed, built, and delivered **50+ complete full-stack & client projects**, handling everything from **relational database architecture (MySQL / SQL)** and **secure backend APIs (PHP / Node.js)** to **modern, responsive front-end interfaces (React / TypeScript / Tailwind CSS)**.
+I've designed, built, and delivered **50+ complete full-stack & client projects** (including **10+ enterprise web apps**, built both solo and in team collaborations), handling everything from **relational database architecture (MySQL / SQL)** and **secure backend APIs (PHP / Node.js)** to **modern, responsive front-end interfaces (React / TypeScript / Tailwind CSS)**.
 
 With a **competitive programming mindset**, I enjoy turning complex problems into clean, high-performance solutions. Whether it's a SaaS dashboard, an e-commerce platform, or a custom business system, I care deeply about **clean architecture, speed, and pixel-perfect UX**. Always learning, always shipping.
 
@@ -44,7 +44,7 @@ With a **competitive programming mindset**, I enjoy turning complex problems int
 
 ## 🚀 Featured Projects
 
-> **50+ full-stack projects completed and sold to clients** · Listed among **1,500+ developer portfolios** in [emmabostian/developer-portfolios](https://github.com/emmabostian/developer-portfolios).
+> **50+ full-stack projects completed and sold** (including **10+ enterprise web apps**, built solo and in team collaborations) · Listed among **1,500+ developer portfolios** in [emmabostian/developer-portfolios](https://github.com/emmabostian/developer-portfolios).
 
 <table>
   <tr>
