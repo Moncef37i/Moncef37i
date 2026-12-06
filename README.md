@@ -1,4 +1,22 @@
-<img src="https://capsule-render.vercel.app/api?type=venom&height=200&color=0e0d0d&text=Moncef%20Souilah&fontSize=50&fontColor=FFFFFF&animation=fadeIn&fontAlignY=40&desc=Full%20Stack%20Software%20Developer%20%7C%20Algeria&descSize=19&descColor=8b949e&descAlignY=64" width="100%" alt="Moncef Souilah - Full Stack Software Developer | Algeria" />
+<img src="https://capsule-render.vercel.app/api?type=waving&height=260&color=0e0d0d&text=Moncef%20Souilah&fontSize=58&fontColor=FFFFFF&animation=fadeIn&fontAlignY=38&desc=Full%20Stack%20Software%20Developer%20%7C%20Algeria&descSize=22&descColor=5bc8f5&descAlignY=60" width="100%" alt="Moncef Souilah - Full Stack Software Developer | Algeria" />
+
+<p align="center">
+  <a href="https://moncef37i.github.io/portfolio/">
+    <img src="https://img.shields.io/badge/Portfolio-2563EB?style=for-the-badge&logo=google-chrome&logoColor=white" alt="Portfolio" />
+  </a>
+  &nbsp;
+  <a href="https://github.com/Moncef37i">
+    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
+  </a>
+  &nbsp;
+  <a href="mailto:souilahmoncef99@gmail.com">
+    <img src="https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail" />
+  </a>
+  &nbsp;
+  <a href="https://wa.me/213673940984">
+    <img src="https://img.shields.io/badge/WhatsApp-25D366?style=for-the-badge&logo=whatsapp&logoColor=white" alt="WhatsApp" />
+  </a>
+</p>
 
 ## 📌 About Me
 
@@ -112,23 +130,3 @@ Outside of coding, I enjoy **football**, **swimming**, **calisthenics**, and com
     </td>
   </tr>
 </table>
-
-## 📬 Connect with Me
-
-<p align="center">
-  <a href="https://moncef37i.github.io/portfolio/">
-    <img src="https://img.shields.io/badge/Portfolio-2563EB?style=for-the-badge&logo=google-chrome&logoColor=white" alt="Portfolio" />
-  </a>
-  &nbsp;
-  <a href="https://github.com/Moncef37i">
-    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
-  </a>
-  &nbsp;
-  <a href="mailto:souilahmoncef99@gmail.com">
-    <img src="https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail" />
-  </a>
-  &nbsp;
-  <a href="https://wa.me/213673940984">
-    <img src="https://img.shields.io/badge/WhatsApp-25D366?style=for-the-badge&logo=whatsapp&logoColor=white" alt="WhatsApp" />
-  </a>
-</p>
