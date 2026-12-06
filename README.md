@@ -2,7 +2,7 @@
 
 ## 📌 About Me
 
-Hi, I'm **Moncef Souilah**, an Independent **Full-Stack Software Developer** from **Algeria 🇩🇿** focused on building fast, scalable, and user-centric web applications.
+Hi, I'm **Moncef Souilah**, an Independent **Full-Stack Software Developer** from **Algeria** focused on building fast, scalable, and user-centric web applications.
 
 I've designed, built, and delivered **50+ complete full-stack & client projects**, handling everything from **relational database architecture (MySQL / SQL)** and **secure backend APIs (PHP / Node.js)** to **modern, responsive front-end interfaces (React / TypeScript / Tailwind CSS)**.
 
