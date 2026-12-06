@@ -2,7 +2,7 @@
 
 ## 📌 About Me
 
-Hi, I'm **Moncef Souilah**, an Independent **Full-Stack Software Developer** from **Algeria** focused on building fast, scalable, and user-centric web applications.
+Hi, I'm **Moncef Souilah**, an Independent **Full-Stack Software Developer** from **Algeria 🇩🇿** focused on building fast, scalable, and user-centric web applications.
 
 I've designed, built, and delivered **50+ complete full-stack & client projects**, handling everything from **relational database architecture (MySQL / SQL)** and **secure backend APIs (PHP / Node.js)** to **modern, responsive front-end interfaces (React / TypeScript / Tailwind CSS)**.
 
@@ -37,10 +37,10 @@ With a **competitive programming mindset**, I enjoy turning complex problems int
 
 | When | Role | What I did |
 | :--- | :--- | :--- |
-| **2025 - Present** | **Full-Stack Developer** · Freelance & Client Projects | Delivered **20+ completed & sold web applications** with full database architecture (MySQL / SQL), PHP & Node.js backends, REST APIs, React, TypeScript, Tailwind CSS, and Vite. |
-| **2024** | **Front-End Developer** · Personal Projects | Crafted responsive websites with HTML5, CSS3, Bootstrap, and JavaScript (ES6+) focused on clean UI and smooth interactions. |
-| **2022** | **Computer Science Studies** · Institut | Formal education in computer science, algorithms, data structures, SQL databases, and programming fundamentals. |
-| **2021** | **Discovered Web Dev** · Self-Development | Started learning HTML and CSS, built first web pages, and never looked back. |
+| **2025 - Present** | **Full-Stack Developer** · Freelance & Client Projects | Designed, built, and delivered **50+ completed & sold web applications** including SaaS school management dashboards, career/roadmap platforms, booking & reservation systems, and e-commerce stores, featuring **MySQL/SQL** database architecture, **PHP & Node.js** REST APIs, user authentication, admin panels, **React**, **TypeScript**, **Tailwind CSS**, and **Vite**. |
+| **2024** | **Front-End Developer** · Personal & Open-Source Projects | Built responsive, animation-rich websites and reusable templates using **HTML5**, **CSS3**, **Bootstrap**, and **JavaScript (ES6+)**, implementing interactive menus, parallax heroes, multilingual support, and smooth scroll experiences. |
+| **2022** | **Computer Science Studies** · Institut | Formal education in computer science: algorithms, data structures, relational database modeling (SQL), and software engineering fundamentals. |
+| **2021** | **Discovered Web Development** · Self-Development | Started with HTML & CSS, built first interactive web pages, and transitioned into full-stack problem solving. |
 
 ## 🚀 Featured Projects
 
