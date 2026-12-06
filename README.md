@@ -44,7 +44,7 @@ With a **competitive programming mindset**, I enjoy turning complex problems int
 
 ## 🚀 Featured Projects
 
-> **50+ full-stack projects completed and sold to clients**: complete end-to-end systems with relational databases (MySQL / SQL), secure backends, and production-ready UIs.
+> **50+ full-stack projects completed and sold to clients** · Listed among **1,500+ developer portfolios** in [emmabostian/developer-portfolios](https://github.com/emmabostian/developer-portfolios).
 
 <table>
   <tr>
