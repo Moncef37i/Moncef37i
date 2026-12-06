@@ -1,8 +1,8 @@
-<img src="https://capsule-render.vercel.app/api?type=venom&height=200&color=0e0d0d&text=Moncef%20Souilah&fontSize=50&fontColor=FFFFFF&animation=fadeIn&fontAlignY=40&desc=Full%20Stack%20Software%20Developer%20%7C%20Algeria%20%F0%9F%87%A9%F0%9F%87%BF&descSize=19&descColor=8b949e&descAlignY=64" width="100%" alt="Moncef Souilah - Full Stack Software Developer | Algeria" />
+<img src="https://capsule-render.vercel.app/api?type=venom&height=200&color=0e0d0d&text=Moncef%20Souilah&fontSize=50&fontColor=FFFFFF&animation=fadeIn&fontAlignY=40&desc=Full%20Stack%20Software%20Developer%20%7C%20Algeria&descSize=19&descColor=8b949e&descAlignY=64" width="100%" alt="Moncef Souilah - Full Stack Software Developer | Algeria" />
 
 ## 📌 About Me
 
-Hi, I'm **Moncef Souilah**, an Independent **Full-Stack Software Developer** from **Algeria** focused on building fast, scalable, and user-centric web applications.
+Hi, I'm **Moncef Souilah**, an Independent **Full-Stack Software Developer** from **Algeria 🇩🇿** focused on building fast, scalable, and user-centric web applications.
 
 I've designed, built, and delivered **20+ complete full-stack & client projects**, handling everything from **relational database architecture (MySQL / SQL)** and **secure backend APIs (PHP / Node.js)** to **modern, responsive front-end interfaces (React / TypeScript / Tailwind CSS)**.
 
@@ -33,7 +33,7 @@ With a **competitive programming mindset**, I enjoy turning complex problems int
   <img src="https://skillicons.dev/icons?i=js,ts,react,tailwind,vite,bootstrap,html,css,php,nodejs,mysql,git,github,vscode,postman,vercel,figma&perline=9&theme=dark" alt="Tech Stack Icons" />
 </p>
 
-## 💼 Experience
+## 📈 Career & Experience
 
 | When | Role | What I did |
 | :--- | :--- | :--- |
@@ -42,7 +42,7 @@ With a **competitive programming mindset**, I enjoy turning complex problems int
 | **2022** | **Computer Science Studies** · Institut | Formal education in computer science, algorithms, data structures, SQL databases, and programming fundamentals. |
 | **2021** | **Discovered Web Dev** · Self-Development | Started learning HTML and CSS, built first web pages, and never looked back. |
 
-## 🚀 Highlights
+## 🚀 Featured Projects
 
 > **20+ full-stack projects completed and sold to clients**: complete end-to-end systems with relational databases (MySQL / SQL), secure backends, and production-ready UIs.
 
