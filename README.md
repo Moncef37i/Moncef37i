@@ -26,7 +26,7 @@ I've designed, built, and delivered **50+ complete full-stack & client projects*
 
 With a **competitive programming mindset**, I enjoy turning complex problems into clean, high-performance solutions. Whether it's a SaaS dashboard, an e-commerce platform, or a custom business system, I care deeply about **clean architecture, speed, and pixel-perfect UX**. Always learning, always shipping.
 
-Outside of coding, I enjoy **football**, **swimming**, **calisthenics**, and competitive FPS games like **Counter-Strike**. Back in **2013**, I contributed to developing Algerian CS community servers (**Zombie Mode**, **Base Builder**, and **FFA**), won a **LAN tournament** with my team in **2015**, and ranked among the **top 1% players in Algeria** in **2016**.
+Outside of coding, I enjoy **football**, **swimming**, **calisthenics**, and competitive FPS games like **Counter-Strike**. Back in **2013**, I contributed to developing Algerian CS community servers (**Zombie Mode**, **Base Builder**, and **FFA**).
 
 ### ⚡ Core Focus Areas
 - 🌐 **End-to-End Full-Stack Engineering:** Building complete web apps with React, TypeScript, PHP, Node.js, and REST APIs.
