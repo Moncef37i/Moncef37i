@@ -137,9 +137,9 @@ Outside of coding, I enjoy **football**, **swimming**, **calisthenics**, and com
 
 | Language | Proficiency |
 | :--- | :--- |
-| 🇩🇿 **Arabic** | `Native` |
-| 🇫🇷 **French** | `Fluent` |
-| 🇬🇧 **English** | `Professional` |
+| **Arabic** | `Native` |
+| **French** | `Fluent` |
+| **English** | `Professional` |
 
 </div>
 
